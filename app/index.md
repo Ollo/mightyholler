@@ -12,27 +12,15 @@ Born out of a love of making music together, Mighty Holler was formed! This grou
 
 ## Upcoming Shows
 
-*5/3* - **Townhall Collaborative - Denver, CO** - 2pm
+*12/4* - **Buffalo Rose - Golden, CO** - 6pm-715pm
 
-*5/9-5/10* - **Bloomgrass Festival Wibby Brewing - Longmont, CO** 
+*12/18* - **Roots Music Project: 5th Annual Jingle Jam - Boulder, CO** - 7pm
 
-*5/14* - **Trade and Post - Del Norte, CO** 
+*12/31* - **Arapahoe Valley Ranch - Grandby, CO** - Time TBD
 
-*5/23-5/24* - **Salida Bluegrass Festival Tres Litros - Salida, CO**
+*2/12/27* - **Timber & Torch - Steamboat Springs, CO** - 330pm-6pm
 
-*5/25* - **Post-BOLDERBoulder - Pattern Break Brewing** - 12pm
-
-*6/13* - **Aspen Bluegrass Series - Aspen, CO**
-
-*7/2* - **Globe Hall - Denver, CO**
-
-*7/4* - **Corner Slice - Steamboat Springs, CO** 
-
-*7/5* - **Mythology - Steamboat Springs, CO**
-
-*7/9* - **Columbine Cafe - Golden, CO**
-
-*7/18* - **MainStage - Lyons, CO**
+*2/13/27* - **The Press - Steamboat Springs, CO** - 8pm
 
 
 
