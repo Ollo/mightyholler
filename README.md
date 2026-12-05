@@ -17,3 +17,5 @@ The site is hosted on Netlify and deploys automatically when `master` is pushed.
 2. `npm run deploy:preview` to publish a draft URL for review (optional)
 3. Commit and `git push origin master` to deploy to production
 4. `npx netlify watch` to follow the build, or check Deploys in the Netlify dashboard
+
+To publish a local build straight to production without going through Git, run `npm run deploy:prod`. Commit and push the same changes afterwards, since the next push to `master` replaces it.

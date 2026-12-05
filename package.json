@@ -10,7 +10,8 @@
     "build:site:watch": "eleventy --serve --watch --config=.eleventy.js",
     "build:css": "sass app/scss:dist --style=compressed",
     "build:css:watch": "sass --style=compressed --watch app/scss:dist",
-    "deploy:preview": "npm run build && netlify deploy --dir dist"
+    "deploy:preview": "npm run build && netlify deploy --dir dist",
+    "deploy:prod": "npm run build && netlify deploy --prod --dir dist"
   },
   "repository": {
     "type": "git",
